@@ -69,3 +69,5 @@ function updateLS() {
 
   localStorage.setItem('notes', JSON.stringify(notes));
 }
+
+// need to check something new everyday to upgrade
